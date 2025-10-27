@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhas Resenhas de Livros</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif; /* Fonte antiga e serifada */
+            background-image: url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* Imagem de estante de livros */
+            background-size: cover; /* Cobre toda a tela */
+            background-attachment: fixed; /* Fixa a imagem ao rolar */
+            background-color: rgba(210, 180, 140, 0.6); /* Marrom com opacidade para deixar a imagem apagadinha e misturar */
+            color: #000000; /* Preto para texto */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: rgba(139, 69, 19, 0.9); /* Marrom escuro semi-transparente para contraste */
+            color: #FFFFFF; /* Branco para contraste */
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid #000000;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: rgba(245, 222, 179, 0.95); /* Marrom bege semi-transparente para seções, para que o fundo apareça levemente */
+            border: 1px solid #8B4513;
+            box-shadow: 0 0 10px rgba(0,0,0,0.5); /* Sombra para efeito antigo */
+        }
+        .review {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-bottom: 1px solid #8B4513;
+        }
+        .review h2 {
+            color: #8B4513;
+            font-size: 1.8em;
+        }
+        .review p {
+            font-size: 1.1em;
+        }
+        footer {
+            background-color: rgba(139, 69, 19, 0.9); /* Marrom escuro semi-transparente */
+            color: #FFFFFF;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Minhas Resenhas de Livros</h1>
+        <p>Um espaço para expor minhas opiniões literárias.</p>
+    </header>
+
+    <div class="container">
+        <div class="review">
+            <h2>Exemplo: "1984" de George Orwell</h2>
+            <p><strong>Autor:</strong> George Orwell</p>
+            <p><strong>Minha Opinião:</strong> Uma obra-prima distópica que me fez refletir sobre liberdade e vigilância. O tom sombrio e a narrativa envolvente me prenderam do início ao fim. Recomendo para quem gosta de ficção especulativa com profundidade filosófica.</p>
+            <p><strong>Nota:</strong> 5/5</p>
+        </div>
+        
+        <!-- Adicione mais resenhas aqui, copiando a estrutura acima -->
+        <div class="review">
+            <h2>Adicione Sua Próxima Resenha Aqui</h2>
+            <p>Edite este HTML para incluir mais opiniões sobre seus livros favoritos.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 - Feito com paixão por livros antigos.</p>
+    </footer>
+</body>
+</html>
